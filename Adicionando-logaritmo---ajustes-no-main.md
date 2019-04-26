@@ -1,0 +1,1 @@
+Adicionado operação de logaritmo + algumas alterações no main, coisas como virgulas ou parenteses extras, alem da chamada do método logaritmo no main.
