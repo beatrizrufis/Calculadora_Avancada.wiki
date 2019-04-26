@@ -1,0 +1,1 @@
+Criei o método soma dentro da classe Cálculo e alterei o main pra receber o instanciamento do método
